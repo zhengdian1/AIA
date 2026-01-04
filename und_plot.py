@@ -1,13 +1,13 @@
 import torch
 from transformers import AutoModelForCausalLM
-from janus.models import MultiModalityCausalLM, VLChatProcessor
-from janus.utils.io import load_pil_images
+from models import MultiModalityCausalLM, VLChatProcessor
+from utils.io import load_pil_images
 import matplotlib.pyplot as plt
 import numpy as np
 import argparse
 
 parser = argparse.ArgumentParser()
-parser.add_argument('--ckpt_path', type=str, required=True)
+parser.add_argument('--ckpt_path', type=str, required=True) 
 parser.add_argument('--prompt', type=str, required=True)
 parser.add_argument('--image_path', type=str, required=True)
 args = parser.parse_args()

@@ -20,12 +20,12 @@
 import torch
 from transformers import AutoModelForCausalLM
 import matplotlib.pyplot as plt
-from janus.models import MultiModalityCausalLM, VLChatProcessor
+from models import MultiModalityCausalLM, VLChatProcessor
 import numpy as np
 import argparse
 
 parser = argparse.ArgumentParser()
-parser.add_argument('--ckpt_path', type=str, required=True)
+parser.add_argument('--ckpt_path', type=str, required=True) 
 parser.add_argument('--prompt', type=str, required=True)
 args = parser.parse_args()
 

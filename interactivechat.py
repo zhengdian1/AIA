@@ -1,8 +1,8 @@
 
 import torch
 from transformers import AutoModelForCausalLM
-from janus.models import MultiModalityCausalLM, VLChatProcessor
-from janus.utils.io import load_pil_images
+from models import MultiModalityCausalLM, VLChatProcessor
+from utils.io import load_pil_images
 import matplotlib.pyplot as plt
 import numpy as np
 import argparse

@@ -19,7 +19,7 @@
 
 import torch
 from transformers import AutoModelForCausalLM
-from janus.models import MultiModalityCausalLM, VLChatProcessor
+from models import MultiModalityCausalLM, VLChatProcessor
 import numpy as np
 import os
 import PIL.Image
